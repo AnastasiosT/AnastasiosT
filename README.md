@@ -11,9 +11,10 @@ My roots are hands-on: Linux, monitoring and automation. I still build my own la
 - [`monitoring-labs`](https://github.com/AnastasiosT/monitoring-labs): Docker and Vagrant labs plus mock APIs for testing monitoring integrations
 - [`checkmk`](https://github.com/AnastasiosT/checkmk): Checkmk plugins, local checks, REST API and Livestatus scripts
 - [`gws-automation-showcase`](https://github.com/AnastasiosT/gws-automation-showcase): Google Workspace automation with Apps Script
+- [`garmin-travel-checklist`](https://github.com/AnastasiosT/garmin-travel-checklist): Connect IQ watch app for the Garmin Enduro 3 with packing lists, live flight status and boarding alerts
 
 **Tech I work with**
 
-Monitoring & observability: Checkmk, Nagios, OpenTelemetry, Grafana · Infrastructure: Kubernetes (k3s), Docker, Vagrant, Terraform, Ansible, Proxmox · Automation: Python, Bash, Google Apps Script, AI-assisted workflows
+Monitoring & observability: Checkmk, Nagios, OpenTelemetry, Grafana · Infrastructure: Kubernetes (k3s), Docker, Vagrant, Terraform, Ansible, Proxmox · Automation: Python, Bash, Google Apps Script, Monkey C (Garmin Connect IQ), AI-assisted workflows
 
 🌐 [anastasios-thomaidis.de](https://anastasios-thomaidis.de) · [LinkedIn](https://linkedin.com/in/thanoscheckmk) · [Email](mailto:mail@anastasios-thomaidis.de)
