@@ -1,7 +1,9 @@
 # Hi, I'm Thanos 👋
 
-I lead Presales, Professional Services and Support at [Checkmk](https://checkmk.com), based in Stuttgart.
-My roots are hands-on: Linux, monitoring and automation, and I still build my own labs.
+I lead Presales, Professional Services, Support and Customer Success at [Checkmk](https://checkmk.com), based in Stuttgart.
+My team of 12 spans North America and APAC. I measure my leadership by how my people grow: three of them have been promoted to senior roles so far, with more to come.
+
+My roots are hands-on: Linux, monitoring and automation. I still build my own labs, on a Proxmox homelab and a small k3s cluster at Hetzner.
 
 **What you'll find here**
 
@@ -14,4 +16,4 @@ My roots are hands-on: Linux, monitoring and automation, and I still build my ow
 
 Monitoring & observability: Checkmk, Nagios, OpenTelemetry, Grafana · Infrastructure: Kubernetes (k3s), Docker, Vagrant, Terraform, Ansible, Proxmox · Automation: Python, Bash, Google Apps Script, AI-assisted workflows
 
-[LinkedIn](https://linkedin.com/in/thanoscheckmk)
+🌐 [anastasios-thomaidis.de](https://anastasios-thomaidis.de) · [LinkedIn](https://linkedin.com/in/thanoscheckmk) · [Email](mailto:mail@anastasios-thomaidis.de)
